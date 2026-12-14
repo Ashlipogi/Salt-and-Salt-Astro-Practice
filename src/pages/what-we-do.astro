@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageBanner from '../components/common/PageBanner.astro';
+import ServiceList from '../components/services/ServiceList.astro';
+import ServicesIntro from '../components/services/ServicesIntro.astro';
+import { media } from '../data/site';
+---
+
+<Layout title="What We Do | Salt & Sand" description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum eu ipsum vel arcu rhoncus euismod eget eu nulla. Aenean non posuere orci.">
+	<PageBanner title="Dolor Sit Amet" subtitle="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum eu ipsum vel arcu rhoncus euismod eget eu nulla. Aenean non posuere orci." image={media.services.hero} imageAlt="A coastal home with a covered outdoor living area." />
+	<ServicesIntro />
+	<ServiceList />
+</Layout>

@@ -1,0 +1,23 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="about-why section-pad" aria-labelledby="about-why-title">
+	<div class="site-container about-why__grid">
+		<div class="about-why__photo"><OptimizedImage src={media.about.beachTerrace} alt="A quiet terrace with soft furnishings overlooking the ocean." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-right-small" /></div>
+		<div class="about-why__copy" data-reveal="slide-left-small" data-reveal-delay="200">
+			<SectionHeading><span id="about-why-title">Sed Ut Nibh</span></SectionHeading>
+			<p class="about-why__desktop-copy">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Donec id enim sit amet urna condimentum bibendum ut eget mi. Proin molestie aliquam tortor sit amet interdum.</p>
+			<p class="about-why__desktop-copy">Fusce blandit lorem sit amet leo posuere fringilla. Aenean ultrices ligula eget purus ullamcorper, eget cursus magna ultrices. Sed purus libero, vulputate non purus elementum, egestas lacinia tortor. Mauris pellentesque elit ac lorem malesuada interdum.</p>
+			<p class="about-why__mobile-copy">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Donec id enim sit amet urna condimentum bibendum ut eget mi. Proin molestie aliquam tortor sit amet interdum.</p>
+			<p class="about-why__mobile-copy">Fusce blandit lorem sit amet leo posuere fringilla. Aenean ultrices ligula eget purus ullamcorper, eget cursus magna ultrices. Sed purus libero, vulputate non purus elementum, egestas lacinia tortor.</p>
+			<ul class="about-features">
+				<li><span class="about-features__icon"><img src="/icons/single-point-of-contact.svg" alt="" aria-hidden="true" /></span><span><strong>Lorem ipsum dolor sit</strong><span>Aenean eleifend sem nec arcu scelerisque, in viverra purus interdum. Pellentesque egestas nisi in nibh mattis cursus.</span></span></li>
+				<li><span class="about-features__icon"><img src="/icons/in-house-team.svg" alt="" aria-hidden="true" /></span><span><strong>Nunc vitae facilisis</strong><span>Sed vitae mauris bibendum, euismod quam quis, suscipit leo. Morbi dignissim vel magna quis lacinia.</span></span></li>
+				<li><span class="about-features__icon"><img src="/icons/coastal-oversight.svg" alt="" aria-hidden="true" /></span><span><strong>Donec convallis malesuada</strong><span>Etiam blandit lorem at augue varius cursus. Suspendisse laoreet augue ac massa tincidunt vulputate.</span></span></li>
+			</ul>
+		</div>
+	</div>
+</section>

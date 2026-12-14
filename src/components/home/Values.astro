@@ -1,0 +1,21 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="home-values" aria-labelledby="home-values-title">
+	<div class="site-container home-values__inner">
+		<div class="home-values__photo"><OptimizedImage src={media.home.propertyCare} alt="A private pool and landscaped garden at a coastal residence." class="cover-image" sizes="(min-width: 1200px) 36vw, 100vw" reveal="slide-left-small" /></div>
+		<div class="home-values__panel" data-reveal="slide-right-small" data-reveal-delay="200">
+			<div class="home-values__card">
+				<span class="brand-mark brand-mark--small brand-mark--accent" aria-hidden="true"></span>
+				<SectionHeading class="home-values__title"><span id="home-values-title">Quisque Eget Nibh Vel Ligula Posuere Condimentum.</span></SectionHeading>
+				<div class="home-values__copy">
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer non ipsum in lacus ullamcorper aliquam sed vitae ipsum.</p>
+					<p>Phasellus et erat vitae arcu aliquam scelerisque. Sed vehicula, nisl quis gravida volutpat, urna felis congue mi, vel varius diam nunc sed ex.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

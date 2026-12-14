@@ -1,0 +1,25 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="about-history section-pad" aria-labelledby="about-history-title">
+	<div class="site-container about-history__grid">
+		<div class="about-history__visual" data-reveal="slide-left-small">
+			<SectionHeading><span id="about-history-title">Lorem Ipsum Dolor</span></SectionHeading>
+			<div class="about-history__photo about-history__photo--first"><OptimizedImage src={media.about.noosaResidences} alt="Noosa residences set above a coastal garden." class="cover-image" sizes="(min-width: 1200px) 42vw, 100vw" /></div>
+						<div class="about-history__prose">
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sit amet tortor ante. Quisque vel magna sed elit congue ultricies vitae ut mi.</p>
+				
+			</div>
+		</div>
+		<div class="about-history__story" data-reveal="slide-right-small" data-reveal-delay="200">
+			<div class="about-history__prose">
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras pharetra leo metus, vitae mattis enim convallis vitae. Nunc rhoncus nisl eu massa rutrum rutrum. Suspendisse sodales vehicula dolor, ac sollicitudin ex semper id. Vivamus vitae elit a metus tincidunt malesuada. Curabitur placerat ornare tellus sed vulputate.</p>
+				<p>Donec in magna vel ipsum bibendum dictum. Ut eget cursus erat, at congue erat. Vestibulum scelerisque, metus in tincidunt interdum, est odio iaculis ligula, quis dignissim sapien arcu sit amet risus. Proin iaculis mauris ante, vitae varius metus interdum sed. Nam ac consectetur lectus, at congue tellus.</p>
+			</div>
+			<div class="about-history__photo about-history__photo--second"><OptimizedImage src={media.about.coastalHome} alt="A quiet coastal home with an ocean outlook." class="cover-image" sizes="(min-width: 1200px) 42vw, 100vw" /></div>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,19 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="home-text-image home-text-image--beyond section-pad" aria-labelledby="beyond-title">
+	<div class="site-container home-text-image__inner">
+		<div class="home-text-image__photo"><OptimizedImage src={media.home.propertyManagement} alt="A relaxed outdoor terrace at a Noosa home." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-left-small" /></div>
+		<div class="home-text-image__copy" data-reveal="slide-right-small" data-reveal-delay="200">
+			<span class="brand-mark brand-mark--small brand-mark--accent" aria-hidden="true"></span>
+			<div>
+				<SectionHeading><span id="beyond-title">Sed Vitae<br class="home-text-image__desktop-break" /> Magna Aliquam.</span></SectionHeading>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ullamcorper ante et metus suscipit, vel dictum quam pharetra. Aliquam erat volutpat. Nam malesuada ante vitae ligula vehicula porta.</p>
+				<p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Curabitur in est urna. Ut at enim finibus, cursus massa sit amet, fringilla quam.</p>
+			</div>
+		</div>
+	</div>
+</section>

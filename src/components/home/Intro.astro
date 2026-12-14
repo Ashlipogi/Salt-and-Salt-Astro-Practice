@@ -1,0 +1,14 @@
+---
+import Button from '../common/Button.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+---
+
+<section class="home-intro section-pad" aria-labelledby="home-intro-title">
+	<div class="site-container home-intro__inner">
+		<div class="home-intro__lead" data-reveal="slide-left-small">
+			<SectionHeading class="home-intro__title"><span id="home-intro-title">Lorem Ipsum,<br />Dolor Sit.</span></SectionHeading>
+			<Button href="/what-we-do" variant="outline">Learn More</Button>
+		</div>
+		<p class="home-intro__body" data-reveal="slide-right-small" data-reveal-delay="200">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent vel risus sed diam viverra blandit. Cras facilisis, sapien ac hendrerit luctus, nisl sem pretium est, vitae varius magna urna in enim.</p>
+	</div>
+</section>

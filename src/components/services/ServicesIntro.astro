@@ -1,0 +1,16 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="services-intro section-pad" aria-labelledby="services-intro-title">
+	<div class="site-container services-intro__grid">
+		<div class="services-intro__copy" data-reveal="slide-left-small">
+			<SectionHeading><span id="services-intro-title">Lorem Ipsum<br />Dolor Sit Amet</span></SectionHeading>
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam scelerisque pharetra nulla vel viverra. Ut tempus tincidunt purus. Cras non malesuada sem. Mauris vel odio vitae massa condimentum volutpat. Nulla a semper lorem, vel iaculis libero. Donec dictum nisi ut finibus hendrerit.</p>
+			<p>Proin in purus volutpat, imperdiet lectus eu, porta magna. Duis porttitor justo nisl, a aliquet orci porttitor ut. Morbi et velit feugiat, maximus nisl vel, porttitor ligula. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Curabitur erat massa, feugiat rhoncus mi quis, feugiat finibus eros. Nulla fermentum nibh vel ipsum suscipit pretium.</p>
+		</div>
+		<div class="services-intro__photo"><OptimizedImage src={media.services.consideredCare} alt="A considered, light-filled interior at a coastal home." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-right-small" revealDelay={200} /></div>
+	</div>
+</section>

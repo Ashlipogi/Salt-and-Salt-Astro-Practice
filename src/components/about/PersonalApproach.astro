@@ -1,0 +1,18 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="about-personal section-pad" aria-labelledby="about-personal-title">
+	<div class="site-container about-personal__grid">
+		<div class="about-personal__photo"><OptimizedImage src={media.about.propertyView} alt="A private balcony with a view toward the Noosa coastline." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-left-small" /></div>
+		<div class="about-personal__copy" data-reveal="slide-right-small" data-reveal-delay="200">
+			<span class="brand-mark brand-mark--small brand-mark--accent" aria-hidden="true"></span>
+			<SectionHeading><span id="about-personal-title">Nunc Aliquet Eros At Dolor Tincidunt</span></SectionHeading>
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sit amet magna et leo interdum dignissim. Aliquam eleifend, ipsum vel scelerisque volutpat, libero sapien aliquet nulla, at elementum est orci nec ligula. Proin vitae eros et lorem porta blandit.</p>
+			<p>Mauris eget tellus eu velit porta congue. Nunc suscipit velit id lectus vulputate fermentum. Nunc eu erat augue. Nulla sodales malesuada purus et bibendum. Sed sed mi in velit tempus mollis. Etiam euismod ante at urna posuere, eu gravida turpis lacinia.</p>
+			<p>Donec ultrices, sem et interdum tincidunt, nibh risus interdum nisi, at feugiat nisi mi eget felis. Fusce nec eros risus. Aenean euismod, libero ac scelerisque pretium, nibh orci commodo elit, nec luctus nisl velit nec urna.</p>
+		</div>
+	</div>
+</section>

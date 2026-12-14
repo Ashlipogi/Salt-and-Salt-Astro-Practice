@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageBanner from '../components/common/PageBanner.astro';
+import ContactSection from '../components/contact/ContactSection.astro';
+import { media } from '../data/site';
+---
+
+<Layout title="Contact Us | Salt & Sand" description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vel neque facilisis, egestas diam et, porta mi.">
+	<PageBanner title="Sed Vitae" subtitle="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vel neque facilisis, egestas diam et, porta mi." image={media.about.propertyView} imageAlt="A private coastal balcony overlooking the sea." />
+	<ContactSection />
+</Layout>
